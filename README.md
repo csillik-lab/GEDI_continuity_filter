@@ -1,4 +1,5 @@
 # GEDI Beam Continuity Filter
+[![DOI](https://zenodo.org/badge/github/1497104315.svg)](https://doi.org/10.5281/zenodo.25218456)
 
 A lightweight Python utility to compute an along-beam **`Continuity`** metric for NASA GEDI HDF5 (`.h5`) footprints across all 8 laser beams (`BEAM0000`–`BEAM1011`), recording the number of consecutive valid shots in each unbroken track segment.
 
@@ -43,3 +44,19 @@ clean_df = update_continuity(
 
 print(clean_df[["beam", "shot_index", "lat", "lon", "Continuity"]].head())
 ```
+## Citation
+
+If you use this software in your research, please cite it as:
+
+> Csillik, O. (2026). *GEDI Continuity Filter* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25218456
+
+```bibtex
+@software{csillik_gedi_continuity_filter_2026,
+  author       = {Csillik, Ovidiu},
+  title        = {GEDI Continuity Filter},
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.25218456},
+  url          = {[https://doi.org/10.5281/zenodo.25218456](https://doi.org/10.5281/zenodo.25218456)}
+}
