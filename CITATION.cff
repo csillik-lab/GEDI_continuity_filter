@@ -4,6 +4,7 @@ title: "GEDI Continuity Filter"
 authors:
   - family-names: "Csillik"
     given-names: "Ovidiu"
+doi: 10.5281/zenodo.25218456
 repository-code: "https://github.com/csillik-lab/GEDI_continuity_filter"
 license: "MIT"
 version: "1.0.0"
