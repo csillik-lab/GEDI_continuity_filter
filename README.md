@@ -23,3 +23,21 @@ By measuring how many **consecutive valid shots** occur sequentially along a sin
 
 ```bash
 pip install h5py numpy pandas
+
+## Quick Start
+<Python>
+from gedi_continuity import read_gedi_h5, update_continuity
+
+# Load raw beam data once
+raw_df = read_gedi_h5("your_gedi_file.h5")
+
+# Compute Continuity at sensitivity >= 0.95 and keep runs of >= 25 consecutive shots
+clean_df = update_continuity(
+    raw_df,
+    require_quality=True,
+    require_non_degraded=True,
+    min_sensitivity=0.95,
+    min_continuity=25,
+)
+
+print(clean_df[["beam", "shot_index", "lat", "lon", "Continuity"]].head())
